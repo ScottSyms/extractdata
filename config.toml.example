@@ -1,0 +1,25 @@
+# Required: S3 connection
+endpoint = "your-s3-endpoint:9000"
+key_id = "YOUR_ACCESS_KEY_ID"
+secret = "YOUR_SECRET_ACCESS_KEY"
+url_style = "path"
+use_ssl = false
+
+# Optional: pre-populate the TUI form
+bucket = "my-bucket"
+prefix = "data/events"
+region = "us-east-1"
+source = "my_source"
+output_dir = "/tmp/extract"
+output_mode = "hive-partitioned"   # "hive-partitioned" or "monolithic"
+mono_filename = "my_extract.parquet"
+start_year = 2025
+start_month = 1
+start_day = 1
+start_hour = 0
+start_minute = 0
+end_year = 2025
+end_month = 12
+end_day = 31
+end_hour = 23
+end_minute = 59
